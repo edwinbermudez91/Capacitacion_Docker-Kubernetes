@@ -17,6 +17,19 @@ spec:
         image: kodekloud/webapp-color   # Imagen que muestra una web con el color definido en APP_COLOR
         ports:
         - containerPort: 8080 # Puerto interno en el que escucha el contenedor
+        readinessProbe:
+          httpGet:
+            path: /
+            port: 8080
+          initialDelaySeconds: 5
+          periodSeconds: 10
+        resources:
+          requests:
+            cpu: "50m"
+            memory: "64Mi"
+          limits:
+            cpu: "200m"
+            memory: "128Mi"
         envFrom:
         - configMapRef:
             name: app-config # Importa todas las variables definidas en el ConfigMap

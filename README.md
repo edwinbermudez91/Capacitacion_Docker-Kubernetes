@@ -2,10 +2,10 @@
 
 # 🐳☸️ Capacitación Práctica: Fundamentos de Docker y Kubernetes
 
-[![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)](./laboratorios/lab1-docker/ejercicio-docker.md)
-[![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)](./laboratorios/lab2-kubernetes/)
-[![FastAPI](https://img.shields.io/badge/FastAPI_Multi--Stage-009688?style=for-the-badge&logo=fastapi&logoColor=white)](./laboratorios/lab1-docker/translate/README.md)
-[![Autor](https://img.shields.io/badge/Instructor-Edwin_Bermúdez-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/edwin-bermudez-cuervo)
+[![Docker](./assets/badge-docker.svg)](./laboratorios/lab1-docker/ejercicio-docker.md)
+[![Kubernetes](./assets/badge-kubernetes.svg)](./laboratorios/lab2-kubernetes/)
+[![FastAPI](./assets/badge-fastapi.svg)](./laboratorios/lab1-docker/translate/README.md)
+[![Autor](./assets/badge-instructor.svg)](https://www.linkedin.com/in/edwin-bermudez-cuervo)
 
 **Repositorio oficial de capacitación práctica diseñado para llevarte desde la creación y optimización de imágenes con Docker hasta el despliegue de aplicaciones Stateless y Stateful en clústeres de Kubernetes.**
 
@@ -78,7 +78,7 @@ Capacitacion_Docker-Kubernetes/
 Puedes realizar todos los laboratorios en tu equipo local o directamente desde el navegador:
 
 1. **Entorno de Contenedores (Docker):**
-   - **En la nube (recomendado sin instalar nada):** [iximiuz Labs](https://labs.iximiuz.com/) o [Play with Docker](https://labs.play-with-docker.com/).
+   - **En la nube (recomendado sin instalar nada):** [Playground Docker y K8s en iximiuz Labs](https://labs.iximiuz.com/trainings/fundamentos-de-docker-y-kubernetes-2ae16ea8/).
    - **En tu máquina local:** [Docker Desktop](https://www.docker.com/products/docker-desktop/) o Docker Engine en Linux.
 2. **Clúster de Kubernetes (para el Lab 2):**
    - `Minikube`, `kind`, Kubernetes integrado en Docker Desktop o un playground de Kubernetes en [iximiuz Labs](https://labs.iximiuz.com/).
@@ -103,8 +103,8 @@ Puedes realizar todos los laboratorios en tu equipo local o directamente desde e
 
 ## 👨‍🏫 Autor y Comunidad
 
-Material creado y mantenido por **Edwin Bermúdez** — *Senior DevOps & SRE | Cloud Native Instructor*.
+Material creado y mantenido por **Edwin Bermúdez** — *DevOps & SRE · Kubernetes & Open Source | Cloud Native Instructor*.
 
 - 🔗 **LinkedIn:** [linkedin.com/in/edwin-bermudez-cuervo](https://www.linkedin.com/in/edwin-bermudez-cuervo)
 - 🐙 **GitHub:** [@edwinbermudez91](https://github.com/edwinbermudez91)
-- 🚢 **¿Quieres profundizar aún más?** Explora nuestro curso de 6 semanas [**De Cero a Capitán en Kubernetes (`Fundamentos-Kubernetes`)**](https://github.com/edwinbermudez91/Fundamentos-Kubernetes).
+- 🚢 **¿Quieres profundizar aún más?** Explora nuestro curso de 7 semanas [**De Cero a Capitán en Kubernetes (`Fundamentos-Kubernetes`)**](https://github.com/edwinbermudez91/Fundamentos-Kubernetes).
