@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="166" height="28" role="img" aria-label="FastAPI Multi-Stage">
-  <rect width="166" height="28" rx="6" fill="#0D1317"/>
-  <rect x="0.5" y="0.5" width="165" height="27" rx="5.5" fill="none" stroke="#00C7B7" stroke-opacity="0.75"/>
-  <text x="83" y="18" fill="#E2E8F0" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11.5" font-weight="700" text-anchor="middle">⚡ FASTAPI MULTI-STAGE</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="28" role="img" aria-label="FastAPI Multi-Stage">
+  <rect width="180" height="28" rx="6" fill="#0D1317"/>
+  <rect x="0.5" y="0.5" width="179" height="27" rx="5.5" fill="none" stroke="#00C7B7" stroke-opacity="0.75"/>
+  <text x="90" y="18" fill="#E2E8F0" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11.5" font-weight="700" text-anchor="middle">⚡ FASTAPI MULTI-STAGE</text>
 </svg>
